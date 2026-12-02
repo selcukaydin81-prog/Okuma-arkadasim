@@ -15,7 +15,8 @@ jobs:
     steps:
       - name: Projeyi al
         uses: actions/checkout@v4
-
+      - name: ZIP ac
+        run: unzip -o OkumaArkadasim-android.zip && cp -rf OkumaArkadasim/* .
       - name: Java 17 kur
         uses: actions/setup-java@v4
         with:
